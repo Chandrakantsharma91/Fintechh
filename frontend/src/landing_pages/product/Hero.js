@@ -1,0 +1,16 @@
+import React from 'react';
+
+function Hero() {
+    return ( 
+        <div className='container text-center mt-5 p-3 border-bottom  '>
+            <h1 className='fs-3'>Zerodha Products</h1>
+            <h3 className='text-muted mt-3 fs-5 '>Sleek, modern, and intuitive trading platforms</h3>
+            <p className='text-muted mt-3 fs-6'>
+                Check out our
+            <a href='' style={{textDecoration:"none"}}> investment offerings  <i class="fa-solid fa-arrow-right"></i> </a>
+            </p>
+        </div>
+     );
+}
+
+export default Hero;
